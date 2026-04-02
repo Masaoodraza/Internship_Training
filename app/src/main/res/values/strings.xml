@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FragmentTesting</string>
+    <string name="understanding_fragments">Understanding Fragments</string>
+    <string name="enter_your_name">Please Enter Your Name</string>
+    <string name="submit">submit</string>
+    <string name="received_name">Received Name :</string>
+</resources>
