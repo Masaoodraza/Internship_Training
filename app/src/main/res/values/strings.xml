@@ -4,4 +4,6 @@
     <string name="enter_your_name">Please Enter Your Name</string>
     <string name="submit">submit</string>
     <string name="received_name">Received Name :</string>
+    <string name="click_me_too">Click Me Too</string>
+    <string name="received_data_is">Received Data is:</string>
 </resources>
